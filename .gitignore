@@ -1,0 +1,11 @@
+# 排除 Python 虛擬環境
+venv/
+__pycache__/
+*.pyc
+
+# 排除包含敏感 Token 的檔案
+.env
+token.env
+
+# 排除 VS Code 個人設定檔
+.vscode/
